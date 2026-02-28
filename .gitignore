@@ -1,0 +1,28 @@
+# Godot editor artifacts
+.import/
+**/.godot/
+*.godotimport
+*.translation
+
+# Generated export configs (keep sample export presets under samples/)
+export.cfg
+export_presets.cfg
+!samples/xr_camera_viewer/export_presets.cfg
+
+# Build outputs / packaged binaries
+addons/quest_pico_camera/bin/
+samples/xr_camera_viewer/android/build/
+samples/xr_camera_viewer/builds/
+samples/xr_camera_viewer/.godot/
+samples/xr_camera_viewer/addons/quest_pico_camera
+
+# User-specific / temporary files
+.DS_Store
+*.tmp
+*.log
+*.swp
+*.swo
+.sconsign.dblite
+
+# ai prompt
+q4-23_godot_camera.sh

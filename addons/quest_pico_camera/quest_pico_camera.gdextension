@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "xr_camera_library_init"
+compatibility_minimum = "4.2"
+load_once = true
+
+[libraries]
+android.debug.arm64 = "res://addons/quest_pico_camera/bin/android/debug/arm64/libxr_camera.android.debug.arm64.so"
+android.release.arm64 = "res://addons/quest_pico_camera/bin/android/release/arm64/libxr_camera.android.release.arm64.so"
+macos.debug = "res://addons/quest_pico_camera/bin/macos/debug/x86_64/libxr_camera.macos.debug.x86_64.dylib"
+macos.release = "res://addons/quest_pico_camera/bin/macos/release/x86_64/libxr_camera.macos.release.x86_64.dylib"
+windows.debug = "res://addons/quest_pico_camera/bin/windows/debug/x86_64/libxr_camera.windows.debug.x86_64.dll"
+windows.release = "res://addons/quest_pico_camera/bin/windows/release/x86_64/libxr_camera.windows.release.x86_64.dll"
+linux.debug = "res://addons/quest_pico_camera/bin/linux/debug/x86_64/libxr_camera.linux.debug.x86_64.so"
+linux.release = "res://addons/quest_pico_camera/bin/linux/release/x86_64/libxr_camera.linux.release.x86_64.so"
